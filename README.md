@@ -1,4 +1,4 @@
-# Book Store Sales & Customer Analytics using SQL
+# Book Store Sales & Customer Analytics using PostgreSQL
 
 ## Project Overview
 
